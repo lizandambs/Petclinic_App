@@ -6,9 +6,9 @@ on:
 
   pull_request:
     branches: [main]
-
+  workflow_dispatch:
 env:
-  JAVA_VERSION: '25'
+  JAVA_VERSION: '17 '
 
   SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
   SONAR_PROJECT_KEY: ${{ vars.SONAR_PROJECT_KEY }}
